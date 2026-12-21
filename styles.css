@@ -438,6 +438,67 @@
         cursor: pointer;
     }
 
+/* Timer rows */
+.timer-item {
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    gap: 16px;
+    margin-bottom: 8px;
+}
+
+.timer-item input {
+    font: inherit;                 /* match the page font */
+    color: inherit;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #999; /* the line underneath */
+    border-radius: 0;
+    padding: 2px 0;
+    text-align: center;
+    outline: none;
+}
+
+.timer-item input:focus {
+    border-bottom-color: rgb(107, 172, 216); /* blue while typing */
+}
+
+.timer-item input[type="text"]   { width: 14ch; }
+.timer-item input[type="number"] { width: 5ch; }
+
+/* Hide the up/down arrows on the number box */
+.timer-item input[type="number"] {
+    appearance: textfield;
+    -moz-appearance: textfield;
+}
+.timer-item input::-webkit-inner-spin-button,
+.timer-item input::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+/* Plain text buttons */
+#start-timers, #add-timer, #reset-timers, .timer-item button {
+    font: inherit;
+    background: none;
+    color: black;
+    border: none;
+    cursor: pointer;
+}
+
+#start-timers { font-size: 20px; }
+
+#start-timers:hover, #add-timer:hover,
+#reset-timers:hover, .timer-item button:hover {
+    color: rgb(107, 172, 216);
+}
+
+
+
+
+
+/* ===== Precedents page ===== */
+/* ===== Precedents page ===== */    
 /* ===== Precedents page ===== */
 /* Scoped to body.prec-page so nothing else on the site is affected. */
  

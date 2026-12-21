@@ -44,22 +44,20 @@ document.addEventListener("DOMContentLoaded", () => {
         ],
         hangboard: [
             { name: "Prep", time: 10 },
-            { name: "Jug Hang", time: 40 },
-            { name: "Rest", time: 45 },
-            { name: "4 Finger Hang", time: 15 },
+            { name: "Jug Hang Relax", time: 10 },
+            { name: "Rest", time: 10 },
+            { name: "Jug Hang", time: 30 },
             { name: "Rest", time: 30 },
-            { name: "Pull Up", time: 10 },
+            { name: "4 Finger Half-Crimp", time: 10 },
             { name: "Rest", time: 30 },
-            { name: "4 Finger Hang", time: 15 },
-            { name: "Rest", time: 30 },
-            { name: "Pull Up", time: 10 },
+            { name: "Pull Up x2", time: 10 },
             { name: "Hang + Crunch", time: 30 },
             { name: "Rest", time: 60 },
-            { name: "3 Finger Hang", time: 10 },
+            { name: "3 Finger Drag", time: 10 },
             { name: "Rest", time: 30 },
-            { name: "Pull Up", time: 10 },
+            { name: "Pull Up x4", time: 10 },
             { name: "Rest", time: 30 },
-            { name: "Jug Hang", time: 40 },
+            { name: "Jug Hang", time: 30 },
         ],
         meditate: [
             { name: "Breath", time: 600 },
@@ -92,7 +90,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // Function to initialize default timers
     function initializeTimers() {
-        for (let i = 1; i <= 3; i++) {
+        for (let i =1 ; i <= 3; i++) {
             const timerItem = document.createElement("div");
             timerItem.classList.add("timer-item");
 
@@ -100,18 +98,18 @@ document.addEventListener("DOMContentLoaded", () => {
             const nameInput = document.createElement("input");
             nameInput.type = "text";
             nameInput.placeholder = "Activity";
-            nameInput.value = `# ${i}`; // Default name
+            // Default name nameInput.value = `# ${i}`; 
 
             // Time Input
             const timeInput = document.createElement("input");
             timeInput.type = "number";
             timeInput.min = "1";
-            timeInput.placeholder = "Seconds";
-            timeInput.value = "30"; // Default time
+            timeInput.placeholder = "Sec";
+            // Default timetimeInput.value = "30"; 
 
             // Remove Button
             const removeButton = document.createElement("button");
-            removeButton.textContent = "Remove";
+            removeButton.textContent = "X";
             removeButton.addEventListener("click", () => {
                 timerList.removeChild(timerItem);
                 updateTimersArray(); // Update timers array when a timer is removed
@@ -140,18 +138,18 @@ document.addEventListener("DOMContentLoaded", () => {
             // Task Name Input
             const nameInput = document.createElement("input");
             nameInput.type = "text";
-            nameInput.placeholder = "Task Name";
+            nameInput.placeholder = "Activity";
 
             // Time Input
             const timeInput = document.createElement("input");
             timeInput.type = "number";
             timeInput.min = "1";
-            timeInput.placeholder = "Seconds";
-            timeInput.value = "30"; // Default time
+            timeInput.placeholder = "Sec";
+            // Default time timeInput.value = "30"; 
 
             // Remove Button
             const removeButton = document.createElement("button");
-            removeButton.textContent = "Remove";
+            removeButton.textContent = "X";
             removeButton.addEventListener("click", () => {
                 timerList.removeChild(timerItem);
                 updateTimersArray(); // Update timers array when a timer is removed
