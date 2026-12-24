@@ -48,14 +48,16 @@ document.addEventListener("DOMContentLoaded", () => {
             { name: "Rest", time: 10 },
             { name: "Jug Hang", time: 30 },
             { name: "Rest", time: 30 },
-            { name: "4 Finger Half-Crimp", time: 10 },
+            { name: "Pull Up x2", time: 10 },
             { name: "Rest", time: 30 },
+            { name: "4 Finger Half-Crimp", time: 10 },
+            { name: "Rest", time: 10 },
             { name: "Pull Up x2", time: 10 },
             { name: "Hang + Crunch", time: 30 },
             { name: "Rest", time: 60 },
             { name: "3 Finger Drag", time: 10 },
             { name: "Rest", time: 30 },
-            { name: "Pull Up x4", time: 10 },
+            { name: "Pull Up x4", time: 20 },
             { name: "Rest", time: 30 },
             { name: "Jug Hang", time: 30 },
         ],
@@ -260,16 +262,16 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
 
-                // Run Timer Function
-                function runTimer() {
-                    if (currentTimerIndex >= timers.length) {
-                        // All timers are complete
-                        timerDisplay.textContent = "All Timers Complete!";
-                        currentTask.textContent = "Current: --";
-                        nextTask.textContent = "Next: --";
-                        AudioManager.playSound("finish");
-                        return;
-                    }
+         // Run Timer Function
+         function runTimer() {
+             if (currentTimerIndex >= timers.length) {
+            // All timers are complete
+                timerDisplay.textContent = "All Timers Complete!";
+                currentTask.textContent = "Current: --";
+                nextTask.textContent = "Next: --";
+                AudioManager.playSound("finish");
+                return;
+            }
 
                     const currentTimer = timers[currentTimerIndex];
                     let timeLeft = currentTimer.time;

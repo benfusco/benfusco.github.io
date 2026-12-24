@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://use.typekit.net/sfv5qlj.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="site_images/favicon.png">
+    <title>Recipe Maker | Bensite</title>
+</head>
+<body>
+    <nav>
+        <div class="nav-header"><a href="index.html">Bensite</a></div>
+        <button class="hamburger" aria-label="Toggle navigation">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+        </button>
+        <ul class="nav-links">
+            <li><a href="index.html">About</a></li>
+            <li><a href="index.html#portfolio">Portfolio</a></li>
+            <li><a href="b_stretch.html">Stretch</a></li>
+            <li><a href="c_precedents.html">Precedents</a></li>
+            <li><a href="d_recipe-maker.html">Recipe Maker</a></li>
+            <li><a href="#footer">Contact</a></li>
+        </ul>
+    </nav>
+ 
+    <main id="recipe-maker">
+        <form id="recipe-form">
+            <h1>Recipe Card Creator</h1>
+            <p>Create a new recipe or load recipes from a .tsv file</p>
+            <label>Recipe name <input id="title" placeholder="Recipe Title"></label>
+            <label>Category
+            <select id="category">
+                <option value="">Choose a Category</option>
+                <option>Main</option>
+                <option>Appetizer</option>
+                <option>Side</option>
+                <option>Dessert</option>
+                <option>Cocktail</option>
+            </select>
+        </label>
+            <label>Cook time <input id="time" placeholder="Time"></label>
+            <label>Cookware <textarea id="cookware" rows="2" placeholder="Cookware"></textarea></label>
+            <label>Preparation, steps separated by ; or new lines
+                <textarea id="preparation" rows="2" placeholder="First step; Second step; Third step"></textarea></label>
+            <label>Ingredients, separated by ; or new lines
+                <textarea id="ingredients" rows="2" placeholder="Ingredient; Ingredient; Ingredient"></textarea></label>
+            <label>Notes <textarea id="notes" rows="2" placeholder="Serving suggestions, timing, and anything else."></textarea></label>
+            <label>Load(.tsv) <input type="file" id="file" accept=".tsv,.txt"></label>
+            <label>Select from loaded <select id="picker" disabled><option>Load a file first</option></select></label>
+        </form>
+
+        <section aria-label="Card preview">
+            <div id="preview"></div>
+            <p id="status" role="status"></p>
+            <div class="downloads">
+                <button type="button" id="download-svg">Download SVG</button>
+                <button type="button" id="download-pdf">Download PDF</button>
+            </div>
+        </section>
+    </main>
+ 
+    <footer id="footer">
+        <div class="footer-container">
+            <h3>Contact</h3>
+            <ul class="footer-links">
+                <li><a href="#" id="email-link" onclick="copyEmail()">bfusco00@gmail.com</a></li>
+                <li><a href="https://www.linkedin.com/in/benfusco/">LinkedIn</a></li>
+                <li><a href="https://www.instagram.com/beryllium.nitride/">Instagram</a></li>
+                <li><a href="https://www.printables.com/@be3n2_1791763">Printables</a></li>
+            </ul>
+            <p>&copy; <span id="year"></span> Ben Fusco. All rights reserved.</p>
+        </div>
+    </footer>
+ 
+    <script src="a_main.js"></script>
+    <script src="d_recipe-font.js"></script>
+    <script src="d_recipe-maker.js"></script>
+</body>
+</html>
+ 
