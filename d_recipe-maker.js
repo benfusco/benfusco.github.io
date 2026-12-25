@@ -122,7 +122,7 @@ function build(showHints) {
     add(v.time, 1088.72, base, fit(v.time, 50, 410));
     add(v.category, TAB.x + 53.5, labelY, labelSize, true);
 
-    add('Preperations', 75, headY, 50);
+    add('Preparations', 75, headY, 50);
     add('Ingredients', 900, headY, 50);
     for (const [list, x] of [[prep, 75], [ing, 949.85]])
       list.splice(0, maxLines).forEach((l, i) => add(l.text, x + l.indent, listY + i * step, body));
@@ -180,7 +180,7 @@ let recipes = [];
 
 function render() {
   cards = build(false).map(toSVG);
-  $('preview').innerHTML = build(true).map(toSVG).join('');
+  $('preview').innerHTML = cards.join('');
   $('status').textContent = cards.length > 1 ? `This recipe needs ${cards.length} cards.` : '';
 }
 
